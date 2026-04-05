@@ -1,0 +1,4 @@
+# Use: python3 -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt
+pynput>=1.7.6
+pylint>=3.0
+autopep8>=2.0
